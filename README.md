@@ -77,3 +77,11 @@ SQL | MySQL | Power BI | DAX | Data Cleaning | Data Modelling | EDA | Data Visua
 
 ## Dataset Source
 Olist Brazilian E-Commerce Public Dataset — Kaggle.
+
+ ## 📊 Power BI Dashboard Preview
+
+### Executive Overview
+![Executive Overview](03_Screenshots/Executive_Overview.png)
+
+### Business Insights & Recommendations
+![Business Insights](03_Screenshots/Business_Insights.png)
